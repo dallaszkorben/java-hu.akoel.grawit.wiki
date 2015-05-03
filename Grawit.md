@@ -65,14 +65,15 @@ This User Interface helps to create test cases and run them on Web applications 
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.2/TEST.xml'>TEST.xml</a></td>
     <td valign="top">jdk1.7.0_60</td>
     <td valign="top">2.45.0</td>
-    <td width="500">
+    <td width="500"><div style="width: 500px" >
   # Changes on the Run screen:
    * The source code appears in the text area instead of consol
    * When a test case started it appears in the result box with a hourglass icon in the RESULT column
    * The out section gets color
    * The section wont collapse anymore
   # The generated source code can be run from console as a normal application
-    </td>
+     </div>    
+   </td>
   </tr> 
 
 
