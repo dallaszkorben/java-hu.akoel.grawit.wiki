@@ -38,7 +38,7 @@ This User Interface helps to create test cases and run them on Web applications 
   <tr>
     <td valign="top"> 1.1.0</td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/grawit-1.1.0.jar'>grawit-1.1.0.jar</a></td>
-    <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/TEST.xml'>TEST.xml</a>/td>
+    <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/TEST.xml'>TEST.xml</a></td>
     <td>jdk1.7.0_60</td>
     <td>2.43.1</td>
     <td>Drag&Drop, Tabs</td>
