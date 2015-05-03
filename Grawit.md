@@ -39,24 +39,24 @@ This User Interface helps to create test cases and run them on Web applications 
     <td valign="top"> 1.1.0</td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/grawit-1.1.0.jar'>grawit-1.1.0.jar</a></td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/TEST.xml'>TEST.xml</a></td>
-    <td>jdk1.7.0_60</td>
-    <td>2.43.1</td>
+    <td valign="top">jdk1.7.0_60</td>
+    <td valign="top">2.43.1</td>
     <td>Drag&Drop, Tabs</td>
   </tr>
   <tr>
     <td valign="top"> 1.2.0</td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.0/grawit-1.2.0.jar'>grawit-1.2.0.jar</a></td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.0/TEST.xml'>TEST.xml</a></td>
-    <td>jdk1.7.0_60</td>
-    <td>2.45.0</td>
+    <td valign="top">jdk1.7.0_60</td>
+    <td valign="top">2.45.0</td>
     <td>Closable Tabs, Table for result, Automatically close Running Tab in case of modifying Test cases</td>
   </tr>
   <tr>
     <td valign="top"> 1.2.1</td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.1/grawit-1.2.1.jar'>grawit-1.2.1.jar</a></td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.1/TEST.xml'>TEST.xml</a></td>
-    <td>jdk1.7.0_60</td>
-    <td>2.45.0</td>
+    <td valign="top">jdk1.7.0_60</td>
+    <td valign="top">2.45.0</td>
     <td>Prints the equivalent java code out the console.</td>
   </tr> 
   <tr>
@@ -65,7 +65,7 @@ This User Interface helps to create test cases and run them on Web applications 
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.2/TEST.xml'>TEST.xml</a></td>
     <td valign="top">jdk1.7.0_60</td>
     <td valign="top">2.45.0</td>
-    <td>
+    <td width="500">
   # Changes on the Run screen:
    * The source code appears in the text area instead of consol
    * When a test case started it appears in the result box with a hourglass icon in the RESULT column
