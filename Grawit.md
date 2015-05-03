@@ -20,11 +20,11 @@ This User Interface helps to create test cases and run them on Web applications 
 
   <tr>
      <th>Version</th>
-     <th width="200">Jar</th>
+     <th>Jar</th>
      <th>Example Test suit</th>
      <th>Environment</th>
      <th>Web driver</th>
-     <th>New</th>
+     <th width="500">New</th>
   </tr>
   
   <tr>
