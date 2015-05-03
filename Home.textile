@@ -24,7 +24,7 @@ This User Interface helps to create test cases and run them on Web applications 
      <th>Example Test suit</th>
      <th>Environment</th>
      <th>Web driver</th>
-     <th>New</th>
+     <th>News_________________________________________________</th>
   </tr>
   
   <tr>
