@@ -14,18 +14,18 @@ I only used some certain elements of the CCDM model to make the project simpler.
 
 <table border="0">
   <tr>
-    <td><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/undertgrund-map-2d-1.png" width="200">
-    <td><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/undergrund-map-2d-2.png" width="200">
-    <td><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/undergrund-map-3d-1.png" height="185">
+    <td><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undertgrund-map-2d-1.png" width="200">
+    <td><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undergrund-map-2d-2.png" width="200">
+    <td><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/undergrund-map-3d-1.png" height="185">
   <tr/>
 
  <tr>
-    <td colspan="2" valign="top"><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/map-2d-1.png" height="230">
-    <td valign="top"><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/map-3d-1.png" height="230">
+    <td colspan="2" valign="top"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/map-2d-1.png" height="230">
+    <td valign="top"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/map-3d-1.png" height="230">
   <tr/>
 
 <tr>
-    <td colspan="3" valign="top"><img src="https://akoel-tdc.googlecode.com/svn/trunk/documents/Pictures/building-3d-1.png" height="230">
+    <td colspan="3" valign="top"><img src="https://github.com/dallaszkorben/akoel-gis-tdc/blob/master/documents/Pictures/building-3d-1.png" height="230">
   <tr/>
 
 <table/>
