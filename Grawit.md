@@ -24,20 +24,20 @@ This User Interface helps to create test cases and run them on Web applications 
      <th>Example Test suit</th>
      <th>Environment</th>
      <th>Web driver</th>
-     <th width="500">New</th>
+     <th>New</th>
   </tr>
   
   <tr>
     <td valign="top"> 1.0.0</td>
-    <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.0.0/grawit-1.0.0.jar grawit-1.0.0.jar]</td>
+    <td valign="top">![grawit-1.0.0.jar](https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.0.0/grawit-1.0.0.jar)</td>
     <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.0.0/TEST.xml TEST.xml]</td>
     <td>jdk1.7.0_60</td>
     <td>2.42.0</td>
-    <td>Small changes</td>
+    <td width="500">Small changes</td>
   </tr>
   <tr>
     <td valign="top"> 1.1.0</td>
-    <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.1.0/grawit-1.1.0.jar grawit-1.1.0.jar]</td>
+    <td valign="top">![grawit-1.1.0.jar](https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/grawit-1.1.0.jar)</td>
     <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.1.0/TEST.xml TEST.xml]</td>
     <td>jdk1.7.0_60</td>
     <td>2.43.1</td>
@@ -45,7 +45,7 @@ This User Interface helps to create test cases and run them on Web applications 
   </tr>
   <tr>
     <td valign="top"> 1.2.0</td>
-    <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.0/grawit-1.2.0.jar grawit-1.2.0.jar]</td>
+    <td valign="top">![grawit-1.2.0.jar](https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.0/grawit-1.2.0.jar)</td>
     <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.0/TEST.xml TEST.xml]</td>
     <td>jdk1.7.0_60</td>
     <td>2.45.0</td>
@@ -53,7 +53,7 @@ This User Interface helps to create test cases and run them on Web applications 
   </tr>
   <tr>
     <td valign="top"> 1.2.1</td>
-    <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.1/grawit-1.2.1.jar grawit-1.2.1.jar]</td>
+    <td valign="top">![grawit-1.2.1.jar](https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.1/grawit-1.2.1.jar)</td>
     <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.1/TEST.xml TEST.xml]</td>
     <td>jdk1.7.0_60</td>
     <td>2.45.0</td>
@@ -61,7 +61,7 @@ This User Interface helps to create test cases and run them on Web applications 
   </tr> 
   <tr>
     <td valign="top"> 1.2.2</td>
-    <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.2/grawit-1.2.2.jar grawit-1.2.2.jar]</td>
+    <td valign="top">![grawit-1.2.2.jar](https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.2.2/grawit-1.2.2.jar)</td>
     <td valign="top">[https://akoel-java-grawet.googlecode.com/svn/tags/1.2.2/TEST.xml TEST.xml]</td>
     <td valign="top">jdk1.7.0_60</td>
     <td valign="top">2.45.0</td>
