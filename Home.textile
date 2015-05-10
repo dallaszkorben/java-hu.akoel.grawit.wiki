@@ -26,15 +26,7 @@ This User Interface helps to create test cases and run them on Web applications 
      <th>Web driver</th>
      <th>News________________________________________________________________</th>
   </tr>
-  
-  <tr>
-    <td valign="top"> 1.0.0</td>
-    <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.0.0/grawit-1.0.0.jar'>grawit-1.0.0.jar</a></td>
-    <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.0.0/TEST.xml'>TEST.xml</a></td>
-    <td>jdk1.7.0_60</td>
-    <td>2.42.0</td>
-    <td width="500">Small changes</td>
-  </tr>
+    
   <tr>
     <td valign="top"> 1.1.0</td>
     <td valign="top"><a href='https://github.com/dallaszkorben/hu.akoel.grawit/blob/1.1.0/grawit-1.1.0.jar'>grawit-1.1.0.jar</a></td>
