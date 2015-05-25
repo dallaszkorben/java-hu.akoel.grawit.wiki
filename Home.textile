@@ -11,7 +11,7 @@ This User Interface helps to create test cases and run them on Web applications 
 *** Prints the equivalent java source code out the console.(The source code can be run from console as a normal application)
 *** Play/Pause/Resume functions
 *** On the Output section links appear to DataModel trees in case of Exceptions
-*Drag & Drop function works on the element trees
+* Drag & Drop function works on the element trees
  
 
 
