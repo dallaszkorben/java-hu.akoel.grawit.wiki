@@ -13,7 +13,8 @@ This User Interface helps to create test cases and run them on Web applications 
 *** Play/Pause/Resume functions
 *** On the Output section links appear to DataModel trees in case of Exceptions
 
-
+*Required Configuration:*
+**InternetExplorerDriver**
 
 
 <table id="tableid">
