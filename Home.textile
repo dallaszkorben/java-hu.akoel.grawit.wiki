@@ -14,7 +14,7 @@ This User Interface helps to create test cases and run them on Web applications 
 *** On the Output section links appear to DataModel trees in case of Exceptions
 
 *Required Configuration:*
-**InternetExplorerDriver**
+* *InternetExplorerDriver*
 
 
 <table id="tableid">
